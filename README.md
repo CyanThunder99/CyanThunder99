@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi everyone, I'm CyanThunder99 ⚡
 
-<!--
-**CyanThunder99/CyanThunder99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend engineer who loves mechanical keyboards and pixel art
 
-Here are some ideas to get you started:
+> QA engineer | Swift. Writing more Kotlin. Into gardening and self-hosting. Conversational Russian. 🔐
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently
+
+- 📚 Learning Julia and SQL
+- 📍 Around Timisoara
+
+### Tech I use
+
+- `Scala`
+- `C & Linux`
+- `C++ & Python`
+- `Go`
+- `SQL & PostgreSQL`
+- `TypeScript & Next.js`
+- `C`
+
+### When I'm not coding
+
+- Enjoys indie music and reading
+- Happiest with a coffee and a blank page
+
+### A few things about me
+
+- 💬 Ask me about Python
+- 📍 Based in Timisoara
